@@ -1,0 +1,29 @@
+[
+  {
+    "id": "bs-vr",
+    "name": "Blade & Sorcery",
+    "package": "com.Warpfrog.BladeAndSorcery",
+    "version": "1.3",
+    "category": "VR",
+    "apkUrl": "https://example.com/blade-and-sorcery.apk",
+    "notes": "Sandbox combat VR"
+  },
+  {
+    "id": "demo-2",
+    "name": "Arena Test",
+    "package": "com.exemplu.arenatest",
+    "version": "1.0",
+    "category": "Multiplayer",
+    "apkUrl": "https://example.com/arena-test.apk",
+    "notes": "Build de test"
+  },
+  {
+    "id": "demo-3",
+    "name": "Space Lab",
+    "package": "com.exemplu.spacelab",
+    "version": "2.1",
+    "category": "Tools",
+    "apkUrl": "https://example.com/space-lab.apk",
+    "notes": "Utilitar VR"
+  }
+]
