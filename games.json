@@ -1,9 +1,38 @@
 [
   {
-    "title": "Nume Joc 1",
-    "packageName": "com.exemplu.joc1",
-    "imageUrl": "https://link-catre-poza.png",
-    "apkUrl": "https://link-direct-catre-fisier.apk",
-    "version": "1.0"
+    "id": "bs-vr",
+    "name": "Blade & Sorcery",
+    "package": "com.Warpfrog.BladeAndSorcery",
+    "version": "1.3",
+    "category": "VR",
+    "sizeMb": 4200,
+    "featured": true,
+    "coverUrl": "https://example.com/bs-cover.jpg",
+    "apkUrl": "https://example.com/blade-and-sorcery.apk",
+    "notes": "Sandbox combat VR, suport mods"
+  },
+  {
+    "id": "arena-test",
+    "name": "Arena Test",
+    "package": "com.exemplu.arenatest",
+    "version": "1.0",
+    "category": "Multiplayer",
+    "sizeMb": 850,
+    "featured": false,
+    "coverUrl": "https://example.com/arena-cover.jpg",
+    "apkUrl": "https://example.com/arena-test.apk",
+    "notes": "Build de test multiplayer"
+  },
+  {
+    "id": "space-lab",
+    "name": "Space Lab",
+    "package": "com.exemplu.spacelab",
+    "version": "2.1",
+    "category": "Tools",
+    "sizeMb": 320,
+    "featured": false,
+    "coverUrl": "https://example.com/spacelab-cover.jpg",
+    "apkUrl": "https://example.com/space-lab.apk",
+    "notes": "Utilitar și benchmark VR"
   }
 ]
